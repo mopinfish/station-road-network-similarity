@@ -1,6 +1,6 @@
 # Source notices and distribution conditions
 
-Release paper1-v0.1.1, dated 2026-11-16. These notices apply to the selected data distributed with this release.
+The original notices below accompanied paper1-v0.1.1 (2026-11-16). They continue to apply to their identified inputs; the walk-revision notice below covers the additional material in paper1-v0.3.0.
 
 Author-created software, tests and technical documentation are licensed under MIT in the accompanying repository. That license does not replace the conditions of research data or third-party contents. Copyright in these new technical descriptions: Noboru Otsuka.
 
@@ -25,3 +25,7 @@ The [archive's own terms](https://masumura.ues.tmu.ac.jp/dr_gis/termsofcondition
 ## No broader claims
 
 These disclosures do not establish spatial independence, causal road-sharing effects, permission to redistribute contributor personal metadata, or identical future availability of the original downloads. The OSM snapshot date is known; its original history download URL and actual retrieval timestamp remain unverified. The current TMU website's displayed file size differs from the saved file, so the saved SHA identifies this input rather than claiming that today's download is byte-identical.
+
+## Walk revision
+
+The baseline graphs under `data/walk_roads/` and their station-level indicators under `data/walk/` use the 2026-07-27 15:04:33 UTC snapshot reconstructed from the Geofabrik Kanto OSM history file. These data carry © OpenStreetMap contributors attribution and ODbL 1.0 terms. Station-group filenames/IDs and projected representative coordinates retain the station-provider conditions above. `station_geography.tsv` records membership and measured road coverage using the same TMU reference polygons and attribution. The supplied graph databases use an attribute allow-list and exclude OSM editor personal metadata. See [WALK_REVISION.md](WALK_REVISION.md).

@@ -7,8 +7,8 @@ authors:
     given-names: "Noboru"
     affiliation: "The University of Electro-Communications"
 license: MIT
-abstract: "Reproduction of station-area road-network similarity from saved road reach/fragments through indicators and main analysis, with the existing saved-input sensitivity and regional/distance modules. The MIT license covers the software; data have separate conditions."
-version: "paper1-v0.2.0"
-date-released: "2026-11-17"
+abstract: "Reproduction of station-area walking networks: saved graphs for three radii, 39 structural indicators, six-category feature selection, cosine similarities for 615 station groups, sensitivity analyses and regional and distance comparisons. The MIT license covers the software; data have separate conditions."
+version: "paper1-v0.3.0"
+date-released: "2026-12-11"
 repository-code: "https://github.com/mopinfish/station-road-network-similarity"
-url: "https://github.com/mopinfish/station-road-network-similarity/releases/tag/paper1-v0.2.0"
+url: "https://github.com/mopinfish/station-road-network-similarity/releases/tag/paper1-v0.3.0"

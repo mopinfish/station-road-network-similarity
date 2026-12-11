@@ -16,5 +16,14 @@
     "main_sensitivity_threads": 1,
     "regional_distance_startup_threads": 8
   },
-  "note": "Observed reference environment; package version pins alone do not fix BLAS build or CPU."
+  "note": "Observed reference environment; package version pins alone do not fix BLAS build or CPU.",
+  "walk_revision": {
+    "reference": "Python 3.12.3 Linux aarch64, same pinned package versions",
+    "osmnx": "2.0.1",
+    "networkx": "3.4.2",
+    "shapely": "2.0.6",
+    "pyproj": "3.7.0",
+    "validated_walk_distance_threads": 4,
+    "validated_walk_measurement_threads_per_process": 1
+  }
 }

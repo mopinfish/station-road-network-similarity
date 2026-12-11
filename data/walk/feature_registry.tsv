@@ -1,0 +1,40 @@
+feature	role	duplicate_of	candidate_order	category
+n_nodes	candidate		1	規模・広がり
+e_edges	candidate		2	規模・広がり
+p_components	audit			
+circuit_index_mu	candidate		3	接続・閉路
+mean_circuit_index_mu_a	candidate		4	密度
+alpha_index	candidate		5	接続・閉路
+beta_index	candidate		6	接続・閉路
+gamma_index	candidate		7	接続・閉路
+avg_shortest_path_Di	candidate		8	経路の距離・迂回
+total_edge_length_L	candidate		9	規模・広がり
+road_density_Dl_m_per_ha	candidate		10	密度
+intersection_count_deg≥3	candidate		11	規模・広がり
+intersection_density_Dc_per_ha	candidate		12	密度
+avg_circuity_A	candidate		13	経路の距離・迂回
+area_m2	candidate		14	規模・広がり
+degree_centrality_mean	candidate		15	中心性
+degree_centrality_std	candidate		16	中心性
+closeness_centrality_mean	candidate		17	中心性
+closeness_centrality_std	candidate		18	中心性
+betweenness_centrality_mean	candidate		19	中心性
+betweenness_centrality_std	candidate		20	中心性
+basic_n	duplicate	n_nodes		
+basic_m	duplicate	e_edges		
+basic_k_avg	duplicate	beta_index		
+basic_edge_length_total	duplicate	total_edge_length_L		
+basic_edge_length_avg	duplicate	basic_street_length_avg		
+basic_streets_per_node_avg	candidate		21	接続・閉路
+basic_intersection_count	candidate		22	規模・広がり
+basic_street_length_total	duplicate	total_edge_length_L		
+basic_street_segment_count	duplicate	e_edges		
+basic_street_length_avg	candidate		23	区間の長さ・曲がり
+basic_circuity_avg	candidate		24	区間の長さ・曲がり
+basic_self_loop_proportion	candidate		25	接続・閉路
+basic_clean_intersection_count	candidate		26	規模・広がり
+basic_node_density_km	candidate		27	密度
+basic_intersection_density_km	candidate		28	密度
+basic_edge_density_km	duplicate	road_density_Dl_m_per_ha		
+basic_street_density_km	duplicate	road_density_Dl_m_per_ha		
+basic_clean_intersection_density_km	candidate		29	密度

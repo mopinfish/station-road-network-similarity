@@ -1,0 +1,3 @@
+condition	n_pairs	rho	defined	reason	n_planned	n_finite	n_undefined	interval_lower	interval_upper	median	interval_method	interval_status	undefined_reasons
+all	188805	-0.2108692499479349	true		2000	2000	0	-0.2578620150651479	-0.16509254998192346	-0.21031221896152674	np.quantile([0.025, 0.975], method='linear')	available_all_finite	
+far	186846	-0.19982875909828257	true		2000	2000	0	-0.24734704729984838	-0.15451052338808127	-0.19926124898786549	np.quantile([0.025, 0.975], method='linear')	available_all_finite	

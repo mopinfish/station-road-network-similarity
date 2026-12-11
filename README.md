@@ -1,6 +1,8 @@
 # Station Road Network Similarity
 
-Version `paper1-v0.2.0` extends the v0.1.1 numerical package with measurement from fixed saved road reach/fragments. It reproduces 39 indicators and connects measured 800 m indicators to the existing main analysis. It does not acquire raw OSM or regenerate road extraction. The software uses the MIT License; the data release combines ODbL for the author-controlled numerical database with the original conditions for separately identified third-party inputs. See `LICENSING.md` for the scope.
+The current release, **paper1-v0.3.0**, analyzes 615 stations and eight selected road-network indicators. Use the [walk revision instructions and data notices](WALK_REVISION.md) for its run commands, inputs, outputs and limits. The historical paper1-v0.2.0 methods and assets remain available below.
+
+The earlier release `paper1-v0.2.0` extends the v0.1.1 numerical package with measurement from fixed saved road reach/fragments. It reproduces 39 indicators and connects measured 800 m indicators to the existing main analysis. It does not acquire raw OSM or regenerate road extraction. The software uses the MIT License; the data release combines ODbL for the author-controlled numerical database with the original conditions for separately identified third-party inputs. See `LICENSING.md` for the scope.
 
 ## Environment and execution
 

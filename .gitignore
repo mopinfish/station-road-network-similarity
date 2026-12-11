@@ -3,3 +3,8 @@ __pycache__/
 .venv/
 outputs/
 /road_inputs/
+
+# Walk graphs are published as individual Release assets.
+/data/walk_roads/walk_*.zip
+/results-walk*/
+/measured-*.tsv

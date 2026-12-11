@@ -137,7 +137,9 @@ def measure(restored):
     for _, _, d in gm.edges(data=True): points.extend(tuple(c[:2]) for c in d['geometry'].coords)
     area = float(MultiPoint(points).convex_hull.area) if points else 0.
     length = float(sum(d['length'] for _, _, d in gm.edges(data=True)))
-    sc_all = ox.stats.count_streets_per_node(restored['pre'].to_directed())
+    sc_all = restored.get('street_counts')
+    if sc_all is None:
+        sc_all = ox.stats.count_streets_per_node(restored['pre'].to_directed())
     streets = {node:int(sc_all[node]) for node in graph}
     ge2, ge3 = sum(c >= 2 for c in streets.values()), sum(c >= 3 for c in streets.values())
     zero = sum(d['length'] == 0. for _, _, d in graph.edges(data=True))
