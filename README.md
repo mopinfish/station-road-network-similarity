@@ -1,10 +1,12 @@
 # Station Road Network Similarity
 
-The current release, **paper1-v0.3.0**, analyzes 615 stations and eight selected road-network indicators. Use the [walk revision instructions and data notices](WALK_REVISION.md) for its run commands, inputs, outputs and limits. The historical paper1-v0.2.0 methods and assets remain available below.
+**paper1-v0.4.0** adds [park-path remeasurement and district overlays](EXTENSION.md) from saved 800 m inputs. It retains the numerical results of paper1-v0.3.0. Start with the linked instructions for the new checks.
+
+The walk revision analyzes 615 stations and eight selected road-network indicators. Use the [walk revision instructions and data notices](WALK_REVISION.md) for its run commands, inputs, outputs and limits. The historical paper1-v0.2.0 methods and assets remain available below.
 
 The earlier release `paper1-v0.2.0` extends the v0.1.1 numerical package with measurement from fixed saved road reach/fragments. It reproduces 39 indicators and connects measured 800 m indicators to the existing main analysis. It does not acquire raw OSM or regenerate road extraction. The software uses the MIT License; the data release combines ODbL for the author-controlled numerical database with the original conditions for separately identified third-party inputs. See `LICENSING.md` for the scope.
 
-## Environment and execution
+## Earlier workflows and reference environment
 
 Reference environment: Python 3.12.3 on Linux aarch64, OpenBLAS 0.3.28 (pthreads, neoversen1), with Python package versions in `requirements.txt`. Exact identifiers/ranks and the reported numerical agreement were checked in this reference environment. The requirements file does not fix the BLAS build or CPU: another environment may produce small floating-point differences and near-tied candidate swaps, causing strict verification to fail. Inspect the recorded boundary gaps in the main/sensitivity `verification.json`; do not rewrite expectations to make the check pass. This package does not distribute the original reference container.
 

@@ -1,12 +1,18 @@
 # Data availability and provenance
 
+## Walk revision and additional inputs
+
+The [extension](EXTENSION.md) uses the existing TMU reference layer and station representatives, the 800 m walk graph archive from paper1-v0.3.0 and a separate park input archive. See `data/walk/park_inputs.json` for its checksums. The walk classification table contains 1,540 decisions. Retain the separate 1,545-row table only for the historical workflow.
+
+## Historical packages
+
 Selected derived tables and fixed numerical inputs are distributed in [paper1-v0.1.1](https://github.com/mopinfish/station-road-network-similarity/releases/tag/paper1-v0.1.1). The original software and accompanying technical documentation use MIT (see `LICENSING.md`); the data terms and independently identified source conditions are set out in `DATA_LICENSE.md` and `SOURCE_NOTICES.md`.
 
 ## Sources behind the saved indicators
 
 | Source | Recorded version and provenance | Release boundary |
 | --- | --- | --- |
-| OpenStreetMap history, Kanto | Snapshot reconstructed at 2026-07-27T15:04:33Z with osmium-tool 1.16.0; original history SHA256 `936240e22ed184ae165d24a6b86830830f8e9a7925f5b7f1bccffb3497315d98`; snapshot SHA256 `0e9906f1d9d57832ee5052e7481ca293552276e32c352bd95857436733b1ab8d` | Raw history and snapshot excluded. Actual original download URL and download time are unconfirmed; the snapshot time is not a download time. |
+| OpenStreetMap history, Kanto | Snapshot reconstructed at 2026-07-27T15:04:33Z with osmium-tool 1.16.0; original history SHA256 `936240e22ed184ae165d24a6b86830830f8e9a7925f5b7f1bccffb3497315d98`; snapshot SHA256 `0e9906f1d9d57832ee5052e7481ca293552276e32c352bd95857436733b1ab8d` | Raw history and snapshot excluded. The Geofabrik Kanto history was retrieved on 2026-08-07 JST (2026-08-06 UTC). The exact transfer completion time and final redirect URL are unknown. |
 | 駅データ.jp | Free station data, version 2026-07-31, fetched 2026-10-14T00:34:43.316110Z; original CSV SHA256 `0e679ce1a254d78134b0e903ddb0a7449cf688ae7c2637baea8940b34e2af030` | Saved station group identifiers are used for joining; adopted group definitions and representative coordinates are provided in the supplement. Original full station CSV excluded. Tokyo active rows yielded 615 groups from 943 records before analysis-specific exclusions. |
 | 東京都立大学 災害復興GISデータアーカイブ | `GKE_LandReadjustment_Tokyo_20231208.geojson`, fetched 2026-10-16T14:44:39Z; SHA256 `40e73522b3d57cebac9d3b10b22b751207c342e716ea5b6f24d615c527f64d5d` | Saved region membership is used; the unchanged adopted GeoJSON is included as a separately identified supplemental input under its original terms. The archive traces the 1931 帝都復興事業誌 map; it does not certify legal boundary precision. |
 

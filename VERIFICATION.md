@@ -78,3 +78,9 @@ These checks cover the walk-network entry points in `WALK_REVISION.md`. Each one
 ### Rights
 
 Verification does not change any licence. The frozen tables in `data/walk_reference/` follow the walk-data terms in `DATA_LICENSE.md`. The walk graph ZIP files are separate Release assets under ODbL 1.0; their SHA256 values are recorded in `data/walk_roads/walk_{600,800,1000}.json` and in the root `manifest.json`.
+
+## paper1-v0.4.0 checks from saved intermediate inputs
+
+The district check reproduced all 615 membership flags and road lengths for the 44 inside stations (maximum absolute difference below 2.36e-8 m). An independent implementation read the GraphML directly. For lines covered by the district, use the entire length, including any repeated geometry.
+
+The standalone park measurement used the 615 compressed station records and the fixed 1,540-row table. All 39 values per measurable station, missingness and condition outcomes were checked against the prior tables. The empty run measured 615 stations. Basic removal left 612 measurable stations, additional removal 610, with 610 common to both. The 3 and 5 isolated origins are expected. For finite values the allowed difference was 1e-12 + 1e-12 times the absolute reference value. The largest observed fraction of that tolerance was below 0.181. This tests the measurement from the stated inputs, not the original extraction or the independent validity of the supplied decisions.

@@ -8,3 +8,7 @@ outputs/
 /data/walk_roads/walk_*.zip
 /results-walk*/
 /measured-*.tsv
+
+/park_inputs_800.zip
+/park-results*/
+/region-geography.tsv

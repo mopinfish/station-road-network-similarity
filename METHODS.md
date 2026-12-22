@@ -1,10 +1,12 @@
 # Saved input supplement and transformation methods
 
+For the 615-station walk revision, use [the walk methods](WALK_REVISION.md) and [the new measurement steps](EXTENSION.md). The earlier classification table and 614-station comparison below belong to the historical workflow.
+
 This supplement supplies adopted classification decisions and reference inputs for the accompanying numerical database. It does not change any analysis result. The published v0.1.1 numerical workflow starts from saved road indicators; the v0.2.0 extension described below adds executable measurement from saved road reach/fragments. Raw OSM acquisition, road simplification, origin selection and reach extraction remain upstream descriptions, not an executable end-to-end reproduction claim. Original OSM history is not distributed here.
 
 ## Inputs and their identity
 
-The OSM snapshot is at **2026-07-27T15:04:33Z**, SHA256 `0e9906f1d9d57832ee5052e7481ca293552276e32c352bd95857436733b1ab8d`. It was obtained by osmium-tool 1.16.0 time filtering of the saved history, followed by reference checks. The history SHA256 is `936240e22ed184ae165d24a6b86830830f8e9a7925f5b7f1bccffb3497315d98`. Its original download URL and actual retrieval timestamp are not verified. The snapshot timestamp is not a download timestamp.
+The OSM snapshot is at **2026-07-27T15:04:33Z**, SHA256 `0e9906f1d9d57832ee5052e7481ca293552276e32c352bd95857436733b1ab8d`. It was obtained by osmium-tool 1.16.0 time filtering of the saved history, followed by reference checks. The history SHA256 is `936240e22ed184ae165d24a6b86830830f8e9a7925f5b7f1bccffb3497315d98`. The Geofabrik Kanto history was retrieved on 2026-08-07 JST (2026-08-06 UTC). The exact transfer completion time and final redirect URL are unknown. The snapshot timestamp is not a download timestamp.
 
 The station source is the [駅データ.jp 2026-07-31 edition](https://www.ekidata.jp/dl/f.php?t=5&d=20260731), retrieved 2026-10-14T00:34:43.316110+00:00, SHA256 `0e679ce1a254d78134b0e903ddb0a7449cf688ae7c2637baea8940b34e2af030`. Access to the source required authentication. No credentials are included and future availability of identical source bytes is not guaranteed.
 

@@ -1,5 +1,7 @@
 # Walk-network revision
 
+For the additional 800 m checks see [Park paths and district overlays](EXTENSION.md). The numerical and graph commands below still use the same inputs as paper1-v0.3.0.
+
 Use Python 3.11 or later (reference version 3.12.3). Run from this repository root using the packages in `requirements.txt` and an output directory that does not already exist.
 
 ```sh

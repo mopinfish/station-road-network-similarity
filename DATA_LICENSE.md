@@ -23,7 +23,7 @@ See `SOURCE_NOTICES.md` for the providers, source editions, links and required n
 
 The package provides the complete selected numerical tables, the upstream transformation descriptions in `METHODS.md`, and the additional adopted classifications, station definitions/representatives and regional reference input in `data/supplement/`. It is prepared as the concrete disclosure corresponding to the database and method/additional-content alternatives in ODbL section 4.6. Its scope has to be read with the distinct rights over third-party contents above; it is not a certification of every legal classification.
 
-The original OSM history and contributor personal metadata are excluded. The original history download URL and actual retrieval time remain unverified. The released v0.1.1 code starts from saved indicators. The v0.2.0 extension adds measurement from saved road reach/fragments, while upstream acquisition and reach extraction remain described methods, not executable regeneration from external OSM. It preserves the adopted research inputs and definitions.
+The original OSM history and contributor personal metadata are excluded. The Geofabrik Kanto history was retrieved on 2026-08-07 JST (2026-08-06 UTC). The exact transfer completion time and final redirect URL are unknown. The released v0.1.1 code starts from saved indicators. The v0.2.0 extension adds measurement from saved road reach/fragments, while upstream acquisition and reach extraction remain described methods, not executable regeneration from external OSM. It preserves the adopted research inputs and definitions.
 
 ## Fixed-road extension
 
@@ -34,3 +34,7 @@ The separately packaged `road_measurement_v1` database is prepared under ODbL 1.
 ## Walk revision
 
 The saved walk graphs in `data/walk_roads/` are OSM-derived databases, © OpenStreetMap contributors, under ODbL 1.0. The author-controlled rights in the numerical database in `data/walk/` are distributed under ODbL 1.0. The same applies to the frozen reference results in `data/walk_reference/`, which hold expected values only. They are data, not software, and are not covered by the MIT grant. Station codes and pair IDs in these tables keep the station provider's terms, and regional group results keep the TMU archive notice. Station codes and station-derived representatives retain the 駅データ.jp terms; the geographic memberships/lengths retain the TMU archive notice. See [the walk revision methods and data inventory](WALK_REVISION.md). This extension preserves the separately identified rights in third-party contents and excludes editor metadata and raw station-provider records.
+
+## Park inputs for the 800 m walk analysis
+
+© OpenStreetMap contributors. The OSM-derived contents of `park_inputs_800.zip` and the author's database rights in `data/walk/park_structure_walk.tsv` are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap attribution](https://www.openstreetmap.org/copyright). Station codes, including filenames, retain the [station provider's conditions](https://www.ekidata.jp/agreement.php). The data are supplied free of charge. The MIT grant covers code, not these datasets. No contributor account metadata or history files are included.

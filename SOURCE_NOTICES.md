@@ -24,8 +24,12 @@ The [archive's own terms](https://masumura.ues.tmu.ac.jp/dr_gis/termsofcondition
 
 ## No broader claims
 
-These disclosures do not establish spatial independence, causal road-sharing effects, permission to redistribute contributor personal metadata, or identical future availability of the original downloads. The OSM snapshot date is known; its original history download URL and actual retrieval timestamp remain unverified. The current TMU website's displayed file size differs from the saved file, so the saved SHA identifies this input rather than claiming that today's download is byte-identical.
+These disclosures do not establish spatial independence, causal road-sharing effects, permission to redistribute contributor personal metadata, or identical future availability of the original downloads. The Geofabrik Kanto history was retrieved on 2026-08-07 JST (2026-08-06 UTC). The exact transfer completion time and final redirect URL are unknown. The distribution address opened was `https://osm-internal.download.geofabrik.de/asia/japan/kanto-internal.osh.pbf`. The reconstructed snapshot represents 2026-07-27 15:04:33 UTC. The current TMU website's displayed file size differs from the saved file, so the saved SHA identifies this input rather than claiming that today's download is byte-identical.
 
 ## Walk revision
 
 The baseline graphs under `data/walk_roads/` and their station-level indicators under `data/walk/` use the 2026-07-27 15:04:33 UTC snapshot reconstructed from the Geofabrik Kanto OSM history file. These data carry © OpenStreetMap contributors attribution and ODbL 1.0 terms. Station-group filenames/IDs and projected representative coordinates retain the station-provider conditions above. `station_geography.tsv` records membership and measured road coverage using the same TMU reference polygons and attribution. The supplied graph databases use an attribute allow-list and exclude OSM editor personal metadata. See [WALK_REVISION.md](WALK_REVISION.md).
+
+## Park inputs for the 800 m walk analysis
+
+© OpenStreetMap contributors. The OSM-derived contents of `park_inputs_800.zip` and the author's database rights in `data/walk/park_structure_walk.tsv` are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap attribution](https://www.openstreetmap.org/copyright). Station codes, including filenames, retain the [station provider's conditions](https://www.ekidata.jp/agreement.php). The data are supplied free of charge. The MIT grant covers code, not these datasets. No contributor account metadata or history files are included.

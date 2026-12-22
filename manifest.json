@@ -1,12 +1,13 @@
 {
   "status": "release-package",
-  "starting_point": "saved walk graphs (separate Release assets) -> 39 indicators at 600/800/1000 m -> walk analysis for 615 stations; earlier v0.2.0 road-fragment chain retained",
+  "starting_point": "saved walk graphs (separate Release assets) -> 39 indicators at 600/800/1000 m -> walk analysis for 615 stations; earlier v0.2.0 road-fragment chain retained; district overlay from saved graphs and park remeasurement from fixed intermediate inputs (see EXTENSION.md)",
   "licensing": {
     "original_software_tests_technical_docs": "MIT",
     "copyright_holder": "Noboru Otsuka",
     "numerical_database_author_rights": "ODbL-1.0",
     "walk_graph_assets": "ODbL-1.0, separate Release assets listed in release_assets",
-    "third_party_contents": "Original station and TMU conditions preserved; see DATA_LICENSE.md and SOURCE_NOTICES.md"
+    "third_party_contents": "Original station and TMU conditions preserved; see DATA_LICENSE.md and SOURCE_NOTICES.md",
+    "park_inputs": "ODbL-1.0; (c) OpenStreetMap contributors; station-code filenames keep the station provider terms"
   },
   "files": {
     ".gitattributes": {
@@ -14,24 +15,28 @@
       "sha256": "20457f7b8f12ad0f24044d26c00c6c9ce552d64ef8611017d0eada28cf960207"
     },
     ".gitignore": {
-      "bytes": 177,
-      "sha256": "2fddb66d553228089d572b6f131d3eb89c922e5da38202f69e06966251105312"
+      "bytes": 237,
+      "sha256": "810b966c54a89088b0f2f336bf839a51f370ecdf0b0407a0542ee35d2c207b9a"
     },
     "CHANGELOG.md": {
-      "bytes": 2186,
-      "sha256": "29f4093764991ddc448e6ff8d02fa172865f78ebfe448b2e40bcc556182b8d09"
+      "bytes": 2550,
+      "sha256": "10d0d84155bc6ed9c2cda9c2a81e39b8fbdf8cf7b68ebe4e1e7cdae12fafc3b3"
     },
     "CITATION.cff": {
-      "bytes": 862,
-      "sha256": "642f16d6196ec3781861eea0ca7312c149d91d71a1654e686f2905239163ca63"
+      "bytes": 900,
+      "sha256": "7a12299ecc262103d439cd483526e066b185f9f96ec98be80a53471c29905f9c"
     },
     "DATA_AVAILABILITY.md": {
-      "bytes": 6137,
-      "sha256": "5b8b6a048a27b92071758a4efad33071df4cd0f89c752c6c21beb0bee842b7db"
+      "bytes": 6603,
+      "sha256": "426f26a922320c7861e22efe39f169b24362a9d0490b1f174cd0327e43566391"
     },
     "DATA_LICENSE.md": {
-      "bytes": 5125,
-      "sha256": "93c603f86c170f34c1f60e23dd95a1483951864dd4f6e23670467b3456c37c42"
+      "bytes": 5813,
+      "sha256": "00833fad798e63f371af809649b83c95ac1eaa74dc13990f061ad5f57596f730"
+    },
+    "EXTENSION.md": {
+      "bytes": 11833,
+      "sha256": "903f7d2612f0326ba5f55a872e353fa497cf288254c77477dd00ad9d88e9624f"
     },
     "LICENSE": {
       "bytes": 1070,
@@ -42,28 +47,28 @@
       "sha256": "920d23f4bb7aa75781453f33938b65d726f478e68ee0314f8789ecfe890d7a6c"
     },
     "METHODS.md": {
-      "bytes": 14447,
-      "sha256": "f39f2d7b7e09c079d0abea4a26c17cc47026315e333142041376ff01fae424b7"
+      "bytes": 14746,
+      "sha256": "23342c93ebf2648f432f4d59993a1fbdb8a094f005a8eb7d2df9ce4e745047db"
     },
     "README.md": {
-      "bytes": 15020,
-      "sha256": "0a3a7b954ff312568d72bf02e5e2a697ab307229f960fdad65dfae4b9b5778a7"
+      "bytes": 15233,
+      "sha256": "e28e9797a5e6d6b9e1b0c09b5d6666e8b38d86014e79f8e2010204d29840ced9"
     },
     "SOURCE_NOTICES.md": {
-      "bytes": 4709,
-      "sha256": "0cee02025ff2e7c1cf9727c4cfc15ea2d78bff44807d87a9f48aab351dffd687"
+      "bytes": 5539,
+      "sha256": "dae4e68fc9ba5c7c56f96c428ef23f01044a4af1bbb16605b5685dbd15aa34f9"
     },
     "UPDATING.md": {
       "bytes": 2230,
       "sha256": "5e7d1872bce5755b6d837debb075e27d041e154f65051a2e09ae6440223d9f30"
     },
     "VERIFICATION.md": {
-      "bytes": 12510,
-      "sha256": "3e1d145181fab3f4e4215dd462537b2730c11da9357a2b54f05b2244be75ff96"
+      "bytes": 13544,
+      "sha256": "d175aa9dbc9813100bbf20c1c5aaf4d63d075bab46fa11018b04395f51fc244a"
     },
     "WALK_REVISION.md": {
-      "bytes": 11418,
-      "sha256": "1bf488c95d97f73f68e21270a9c4f3dbf3a6449cc4d36c643933bde55a94e1d5"
+      "bytes": 11588,
+      "sha256": "6258607f1c29eff46cb5afd9226d8c6d403bdd5ecd11bd31a8f1c2d73219407b"
     },
     "data/README.md": {
       "bytes": 483,
@@ -329,9 +334,17 @@
       "bytes": 369052,
       "sha256": "d8f7efbea794374155759b85f366231511839c66b33e937ff46e9c9e770ce314"
     },
+    "data/walk/park_inputs.json": {
+      "bytes": 51185,
+      "sha256": "bcbde4c58eea9882d41159bd8f0b222f0f0304e96312b2474687c8226c6a45ce"
+    },
     "data/walk/park_plus_undetermined.tsv": {
       "bytes": 368152,
       "sha256": "94e30f3c2f2e1db88b70754ac4f91803267bd306172894cb468e3a68d59c11bc"
+    },
+    "data/walk/park_structure_walk.tsv": {
+      "bytes": 33938,
+      "sha256": "9fb4b11979396e004582a7e530acd6ab7e0465c2151af4f193e25f9258951b21"
     },
     "data/walk/station_geography.tsv": {
       "bytes": 31588,
@@ -417,6 +430,22 @@
       "bytes": 3612,
       "sha256": "e854e808020f0b77faab560a430d1b0adb39aed777664c7e9130e8dc93673f73"
     },
+    "paper1/walk_park_batch.py": {
+      "bytes": 18063,
+      "sha256": "d2a37599f86a28a98c39119a8fce1b47f9b24d1bb0237c697e2ab5c0c6483f9e"
+    },
+    "paper1/walk_park_measure.py": {
+      "bytes": 43252,
+      "sha256": "d85b29d2d2b5e28dbe2377a5c336db53c499ec107990d67b756584363a2fff69"
+    },
+    "paper1/walk_park_rules.py": {
+      "bytes": 25734,
+      "sha256": "d73244908f89d2f7ee3ae81e67e5914211277ef5e50c1405cf9ae4b89b17dfb9"
+    },
+    "paper1/walk_region.py": {
+      "bytes": 19953,
+      "sha256": "6a76066d52563ddd613d4b3ee83ad9eaf5f4ca36264ec9bde61422bae4c0a98a"
+    },
     "paper1/walk_verify.py": {
       "bytes": 6968,
       "sha256": "b89b888c17901aa343caa7d46b48ebb589cdb799307261d4167fe9c9e92c6ca7"
@@ -457,6 +486,10 @@
       "bytes": 2506,
       "sha256": "7e0ba044e57fb057511854bcfdfb0f9e8f8bc046df0928ae7c6f2712d4e1917b"
     },
+    "tests/test_walk_extension.py": {
+      "bytes": 1627,
+      "sha256": "2d396113ab61e7ef9994eb6a6186723ca0f11406775e23bccd0f580da259c5fc"
+    },
     "tests/test_walk_revision.py": {
       "bytes": 2600,
       "sha256": "71deb66b005d48a63c9b6338172e7ee0d29003913e7857e0bcef8b93606c3b22"
@@ -492,17 +525,28 @@
       "url": "https://github.com/mopinfish/station-road-network-similarity/releases/download/paper1-v0.3.0/walk_1000.zip",
       "member_manifest": "data/walk_roads/walk_1000.json",
       "license": "ODbL-1.0; (c) OpenStreetMap contributors; station-code filenames keep the station provider terms"
+    },
+    {
+      "name": "park_inputs_800.zip",
+      "radius_m": 800,
+      "members": 615,
+      "bytes": 107305104,
+      "sha256": "8c86a3bed584bca705d1a012b2a460f34884b6f76b134f67fe5d91ae2a1c74c5",
+      "url": "https://github.com/mopinfish/station-road-network-similarity/releases/download/paper1-v0.4.0/park_inputs_800.zip",
+      "member_manifest": "data/walk/park_inputs.json",
+      "license": "ODbL-1.0; (c) OpenStreetMap contributors; station-code filenames keep the station provider terms"
     }
   ],
-  "version": "paper1-v0.3.0",
+  "version": "paper1-v0.4.0",
   "repository": "https://github.com/mopinfish/station-road-network-similarity",
   "baseline_manifest_sha256": "17a800c2d2e8b214fe3206225bf3ee33b9d4816174c484c6922c746b0da51821",
-  "previous_version": "paper1-v0.2.0",
-  "previous_manifest_sha256": "03ac285cfd0928019629a4e1517bae232c372bcf14d8516402103af29262f06c",
+  "previous_version": "paper1-v0.3.0",
+  "previous_manifest_sha256": "700d15be261fde66682ac81699c7ea047797204a72b2343ac2e71ccff3d4cc99",
   "retained_tags": [
     "paper1-v0.1.0",
     "paper1-v0.1.1",
-    "paper1-v0.2.0"
+    "paper1-v0.2.0",
+    "paper1-v0.3.0"
   ],
-  "road_data_publication": "paper1-v0.2.0 road archive remains the separate Release asset pinned in road_data.json; walk graphs for paper1-v0.3.0 are the three release_assets"
+  "road_data_publication": "Reuse the pinned v0.2.0 road archive and v0.3.0 walk archives. Add only park_inputs_800.zip in v0.4.0."
 }

@@ -1,5 +1,9 @@
 # Change log
 
+## paper1-v0.4.0
+
+Recompute district membership and road coverage. Re-evaluate park-path cuts and remeasure the network from saved station inputs and a fixed structural-way decision table. Add one ZIP and reuse the three walk graph archives from paper1-v0.3.0. Clarify the history retrieval date. No changes to the published measurement tables or selection rule.
+
 ## paper1-v0.3.0 — 2026-12-11
 
 Add the walk-network revision for 615 stations. The new entry points measure saved walk networks at three radii, select eight of 29 candidates, and reproduce the main similarities and sensitivity analyses from the measured inputs. Each radius has a separate ODbL Release asset. See [instructions, sources and limitations](WALK_REVISION.md). Older tags preserve their own network definitions and reported results.
